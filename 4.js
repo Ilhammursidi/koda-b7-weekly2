@@ -1,7 +1,6 @@
 const fetchData = (status) => {
   return new Promise((resolve, reject) => {
-    const isWork = true;
-    if (isWork) {
+    if (status) {
       setTimeout(() => {
         resolve("Data berhasil diambil");
       }, 3000);
@@ -11,17 +10,19 @@ const fetchData = (status) => {
   });
 };
 
-fetchData()
+fetchData(false) // versi false
   .then((result) => {
     console.log(result);
+    return result;
   })
   .catch((error) => {
     console.log(error);
   });
 
+
 async function getData() {
   try {
-    const hasil = await fetchData(); 
+    const hasil = await fetchData(true); 
     console.log(hasil);
   } catch(error) {
     console.log(error.message);
