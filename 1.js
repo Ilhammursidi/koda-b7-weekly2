@@ -1,6 +1,6 @@
 function triangle(n) {
   let enter = "";
-  if (typeof n !== "number" || n < 0) {
+  if (typeof n !== "number" || n < 1) {
     console.log("Parameter harus berupa angka dan harus nomor positif");
   } else {
     for (let i = 1; i <= n; i++) {
@@ -18,3 +18,4 @@ console.log(triangle(3));
 console.log(triangle(5));
 console.log(triangle("abc"));
 console.log(triangle(-1));
+console.log(triangle(0));
